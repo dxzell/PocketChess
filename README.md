@@ -36,8 +36,6 @@ The tab completion lists every valid mode.
 
 Example: `/chess duel Dxxzel 5|2`
 
-All relevant commands support tab completion.
-
 ## Technologies
 
 - Java 21
